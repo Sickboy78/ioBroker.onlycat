@@ -46,6 +46,10 @@ OnlyCat® is a registered trademarks of [VirtualV Trading Ltd.](https://www.only
   ### **WORK IN PROGRESS**
 -->
 
+### **WORK IN PROGRESS**
+
+* (Sickboy78) dependency updates
+
 ### 0.6.3 (2026-09-22)
 
 * (Sickboy78) dependency updates
