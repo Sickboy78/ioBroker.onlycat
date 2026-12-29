@@ -1,4 +1,10 @@
 # Older changes
+
+## 0.5.4 (2026-02-09)
+
+* (Sickboy78) added removal of deleted or renamed devices and transit policies
+* (Sickboy78) fixed bug if device has no events
+
 ## 0.5.3 (2026-01-09)
 
 * (Sickboy78) dependency updates

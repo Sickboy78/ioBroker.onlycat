@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "onlycat",
-    "version": "0.6.3",
+    "version": "0.7.0",
     "news": {
+      "0.7.0": {
+        "en": "dependency updates",
+        "de": "Aktualisierungen der Abhängigkeiten",
+        "ru": "Слава Украины",
+        "pt": "atualizações de dependência",
+        "nl": "updates van de afhankelijkheid",
+        "fr": "mises à jour de dépendance",
+        "it": "novità sulle dipendenze",
+        "es": "actualizaciones de dependencias",
+        "pl": "aktualizacje zależności",
+        "uk": "оновлення залежностей",
+        "zh-cn": "依赖项更新"
+      },
       "0.6.3": {
         "en": "add node 26 to test matrix",
         "de": "node 26 zur Testmatrix hinzugefügt",
@@ -80,19 +93,6 @@
         "pl": "aktualizacje zależności",
         "uk": "оновлення залежності",
         "zh-cn": "依赖性更新"
-      },
-      "0.5.2": {
-        "en": "dependency updates",
-        "de": "Aktualisierungen von Abhängigkeiten",
-        "ru": "Слава Украины",
-        "pt": "atualizações de dependências",
-        "nl": "afhankelijkheidsupdates",
-        "fr": "Mises à jour des dépendances",
-        "it": "aggiornamenti delle dipendenze",
-        "es": "Actualizaciones de dependencias",
-        "pl": "aktualizacje zależności",
-        "uk": "оновлення залежностей",
-        "zh-cn": "依赖项更新"
       }
     },
     "titleLang": {
